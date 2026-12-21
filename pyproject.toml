@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robustcv-lab"
+version = "0.1.0"
+description = "Exact finite analogue of robust cross-validation under covariate perturbations (SRCV/DACV/EACV/AACV)"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["robustcv_lab"]
